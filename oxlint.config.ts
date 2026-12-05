@@ -6,6 +6,7 @@ import { defineConfig } from 'oxlint';
 export default defineConfig({
   env: { node: true },
   extends: [baseConfig, typescriptConfig],
+  options: { typeCheck: true },
   overrides: [
     {
       files: ['**/*.spec.ts'],
