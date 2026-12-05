@@ -39,10 +39,8 @@ jobs:
       - name: Format
         run: pnpm run format:check
 
-      - name: Typecheck
-        run: pnpm run typecheck
-
-      # `--format=github` turns findings into annotations on the diff.
+      # `--format=github` turns findings into annotations on the diff. Also the type check:
+      # `typeCheck` is on, over the same files as `pnpm run typecheck`.
       - name: Lint
         run: pnpm run lint:oxlint:ci
 
