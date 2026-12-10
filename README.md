@@ -27,14 +27,14 @@ jobs:
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
-      - uses: stats-forge/github-stats-forge-action@7bed01281707010a9ea3d49d3bca36929f255af4 # v0.18.0
+      - uses: stats-forge/github-stats-forge-action@b65ba660041396e7db92228606e6b4d79db3aca7 # v0.19.0
         with:
           card: stats
           path: profile/stats.svg
           options: '?username=octocat&show_icons=true&theme=github_light,github_dark'
           token: ${{ secrets.STATS_PAT }}
 
-      - uses: stats-forge/github-stats-forge-action@7bed01281707010a9ea3d49d3bca36929f255af4 # v0.18.0
+      - uses: stats-forge/github-stats-forge-action@b65ba660041396e7db92228606e6b4d79db3aca7 # v0.19.0
         with:
           card: top-langs
           path: profile/langs.svg
