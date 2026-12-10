@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.19.0
+
+### Minor Changes
+
+- [#197](https://github.com/stats-forge/github-stats-forge-action/pull/197) [`05d00a1`](https://github.com/stats-forge/github-stats-forge-action/commit/05d00a1249c12f0f887fb5a8498e138d7a1e9264) - Render with [`@stats-forge/github-stats-forge-core@0.19.0`](https://github.com/stats-forge/github-stats-forge/releases/tag/%40stats-forge/github-stats-forge-core%400.19.0)
+
 ## 0.18.0
 
 ### Minor Changes
