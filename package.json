@@ -26,7 +26,7 @@
   },
   "dependencies": {
     "@actions/core": "3.0.1",
-    "@stats-forge/github-stats-forge-core": "0.19.0"
+    "@stats-forge/github-stats-forge-core": "0.20.0"
   },
   "devDependencies": {
     "@changesets/cli": "3.0.3",
