@@ -23,6 +23,7 @@ minimumReleaseAgeExclude:
   - '@stats-forge/github-stats-forge-core'
   - '@marcalexiei/oxfmt-config'
   - '@marcalexiei/oxlint-config'
+  - changesets-changelog-github-conventional
 
 # Reject a version with weaker publish trust evidence than an earlier one.
 trustPolicy: no-downgrade

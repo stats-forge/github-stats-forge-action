@@ -51,6 +51,7 @@ Nothing is published to npm; the action is consumed by tag.
 
 1. Add a changeset to any pull request that changes what the action does: `pnpm changeset`.
    It writes a file under `.changeset/` naming the bump and the line the changelog will carry.
+   That line opens with a conventional type, as in `feat: …`, which `pnpm lint:changesets` checks.
    A pull request that changes nothing for consumers needs none.
 2. Changesets keeps a `Version Packages` PR open with the pending bump and generated `CHANGELOG.md`, updating it as more changesets land.
 3. Merge that PR.
