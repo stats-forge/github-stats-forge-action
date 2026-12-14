@@ -39,6 +39,9 @@ jobs:
       - name: Format
         run: pnpm run format:check
 
+      - name: Lint (changesets)
+        run: pnpm run lint:changesets
+
       # `--format=github` turns findings into annotations on the diff. Also the type check:
       # `typeCheck` is on, over the same files as `pnpm run typecheck`.
       - name: Lint
