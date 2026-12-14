@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.20.0
+
+### ✨ Features
+
+- Render with [`@stats-forge/github-stats-forge-core@0.20.0`](https://github.com/stats-forge/github-stats-forge/releases/tag/%40stats-forge/github-stats-forge-core%400.20.0) ([#203](https://github.com/stats-forge/github-stats-forge-action/pull/203) by [@marcalexiei](https://github.com/marcalexiei))
+
 ## 0.19.0
 
 ### ✨ Features
