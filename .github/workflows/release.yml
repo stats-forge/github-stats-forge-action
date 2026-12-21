@@ -22,7 +22,9 @@ defaults:
 jobs:
   release:
     name: Release
-    environment: release
+    environment:
+      name: release
+      deployment: false
 
     runs-on: ubuntu-26.04
 
@@ -85,7 +87,9 @@ jobs:
   # inside a green release: the tag is already out by the time it runs.
   comment:
     name: Comment
-    environment: release # where the release helper's credentials live
+    environment:
+      name: release # where the release helper's credentials live
+      deployment: false
 
     needs: release
     if: ${{ needs.release.outputs.published == 'true' }}
