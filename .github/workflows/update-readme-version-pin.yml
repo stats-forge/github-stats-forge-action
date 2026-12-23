@@ -69,7 +69,7 @@ jobs:
           tag: ${{ env.TAG }}
 
       # A clean tree opens no PR.
-      # jactionlint ignore=superfluous-actions
+      # arbitre ignore=superfluous-actions
       - name: Create Pull Request if the README changed
         id: create_pr
         uses: peter-evans/create-pull-request@3ffccacd46053766916f087ce41d627c0b8cf2d1 # v8.1.3
