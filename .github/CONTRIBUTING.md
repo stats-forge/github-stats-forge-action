@@ -2,6 +2,8 @@
 
 ## Local Development
 
+Set up Node.js and pnpm first: <https://marcalexiei.github.io/contribute/setup-pnpm-nvm.html>
+
 ```bash
 pnpm install      # also installs the git hooks, via lefthook
 pnpm build        # esbuild src/index.ts -> dist/index.js
@@ -34,6 +36,10 @@ So `main` holds no bundle, and no tagged commit is ever without one.
 
 Locally, `pnpm build` writes it; the `pre-commit` hook rebuilds it whenever `src/` changes, because the tests run it.
 
+## Commit rules
+
+<https://marcalexiei.github.io/contribute/commit-rules.html>
+
 ## License
 
 Contributions are under the same [MIT License](https://choosealicense.com/licenses/mit/) as the project.
@@ -49,9 +55,7 @@ Issues with the cards themselves belong in [github-stats-forge](https://github.c
 Releases are automated by [Changesets](https://github.com/changesets/changesets).
 Nothing is published to npm; the action is consumed by tag.
 
-1. Add a changeset to any pull request that changes what the action does: `pnpm changeset`.
-   It writes a file under `.changeset/` naming the bump and the line the changelog will carry.
-   That line opens with a conventional type, as in `feat: …`, which `pnpm lint:changesets` checks.
+1. [Add a changeset](https://marcalexiei.github.io/contribute/release-changesets.html#add-a-changeset) to any pull request that changes what the action does.
    A pull request that changes nothing for consumers needs none.
 2. Changesets keeps a `Version Packages` PR open with the pending bump and generated `CHANGELOG.md`, updating it as more changesets land.
 3. Merge that PR.
