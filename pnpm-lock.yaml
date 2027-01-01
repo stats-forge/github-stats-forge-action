@@ -189,8 +189,8 @@ importers:
         specifier: 3.0.1
         version: 3.0.1
       '@stats-forge/github-stats-forge-core':
-        specifier: 0.20.0
-        version: 0.20.0
+        specifier: 0.22.0
+        version: 0.22.0
     devDependencies:
       '@changesets/cli':
         specifier: 3.2.0
@@ -1153,8 +1153,8 @@ packages:
     peerDependencies:
       zod: ^4.6.7
 
-  '@stats-forge/github-stats-forge-core@0.20.0':
-    resolution: {integrity: sha512-GUMqa7qb55zG3apum0WJ6aquVrg+sxePyPzewD1i4HS2U7/5uZb/URpEpbc5NzKGRvaOMoYRU1OMKP8r0kPiRQ==}
+  '@stats-forge/github-stats-forge-core@0.22.0':
+    resolution: {integrity: sha512-+vLDVvyRE+PIcBoAY7ro4kUp3YgNCVOaEuVrtFeHiUBig5Vg3ByqEBHQz7jdeLzOIybaGkXMXbjtld9mV5WH2w==}
     engines: {node: ^24 || >=26}
 
   '@tybys/wasm-util@0.10.5':
@@ -2400,7 +2400,7 @@ snapshots:
     dependencies:
       zod: 4.6.7
 
-  '@stats-forge/github-stats-forge-core@0.20.0':
+  '@stats-forge/github-stats-forge-core@0.22.0':
     dependencies:
       '@stats-forge/card-kit': 0.3.0(zod@4.6.7)
       zod: 4.6.7
