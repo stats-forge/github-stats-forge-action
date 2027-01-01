@@ -1,7 +1,7 @@
 import { mkdir, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 
-import { getInput, info, setOutput } from '@actions/core';
+import { getBooleanInput, getInput, info, setOutput } from '@actions/core';
 import {
   CardConfig,
   contributedTo,
@@ -186,6 +186,7 @@ export const run = async (): Promise<void> => {
     hints: HINTS,
     githubApiUrl: apiUrl === '' ? undefined : apiUrl,
     wakatimeHosts: wakatimeHosts.length > 0 ? wakatimeHosts : undefined,
+    includePrivateRepositories: getBooleanInput('include-private'),
   });
 
   const result = await handler(options, config);

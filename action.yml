@@ -25,6 +25,10 @@ inputs:
     description: Comma-separated WakaTime hosts the wakatime card's `wakatime_host` may name. Replaces the default, wakatime.com, so list it to keep it.
     required: false
     default: ''
+  include-private:
+    description: Count the private repositories `token` can read in the stats, top-langs, org-activity and org-calendar cards (`true` or `false`).
+    required: false
+    default: 'false'
 
 outputs:
   path:

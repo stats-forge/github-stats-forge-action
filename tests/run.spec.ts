@@ -50,6 +50,7 @@ vi.mock(import('@actions/core'), () => ({
     }
     return value;
   },
+  getBooleanInput: (name: string): boolean => mocks.inputs.get(name) === 'true',
 }));
 
 // Only the handlers are doubled: the real `CardConfig` is what the action builds,
@@ -208,6 +209,20 @@ describe(run, () => {
     expect(mocks.handlers.stats).toHaveBeenCalledWith(
       expect.anything(),
       expect.objectContaining({ wakatimeHosts: ['wakatime.com'] }),
+    );
+  });
+
+  it.each([
+    ['true', true],
+    ['false', false],
+  ])('passes include-private=%s on to the renderer as %s', async (input, expected) => {
+    mocks.inputs.set('include-private', input);
+
+    await run();
+
+    expect(mocks.handlers.stats).toHaveBeenCalledWith(
+      expect.anything(),
+      expect.objectContaining({ includePrivateRepositories: expected }),
     );
   });
 
