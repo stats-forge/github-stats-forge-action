@@ -97,17 +97,27 @@ On a GitHub Enterprise Server runner the cards are drawn from that server's API,
 
 ## Inputs
 
-| Input            | Required | Default        | Description                                                                                                                                            |
-| ---------------- | -------- | -------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| `card`           | yes      | —              | `stats`, `top-langs`, `pin`, `wakatime`, `gist`, `contributed-to`, `org`, `org-activity` or `org-calendar`.                                            |
-| `path`           | yes      | —              | Output path, including the filename.                                                                                                                   |
-| `options`        | no       | `""`           | Query string (`key=value&...`) or JSON. Repeated keys join with commas.                                                                                |
-| `token`          | no       | `github.token` | GitHub token. Private repo stats need a PAT with `repo` and `read:user`; gists need one with `gist`.                                                   |
-| `wakatime-hosts` | no       | `""`           | Comma-separated hosts the wakatime card's `wakatime_host` may name, such as `wakapi.dev`. Replaces the default, `wakatime.com`, so list it to keep it. |
+| Input             | Required | Default        | Description                                                                                                                                            |
+| ----------------- | -------- | -------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| `card`            | yes      | —              | `stats`, `top-langs`, `pin`, `wakatime`, `gist`, `contributed-to`, `org`, `org-activity` or `org-calendar`.                                            |
+| `path`            | yes      | —              | Output path, including the filename.                                                                                                                   |
+| `options`         | no       | `""`           | Query string (`key=value&...`) or JSON. Repeated keys join with commas.                                                                                |
+| `token`           | no       | `github.token` | GitHub token. Private repositories need a PAT that can read them; gists need one with `gist`.                                                          |
+| `wakatime-hosts`  | no       | `""`           | Comma-separated hosts the wakatime card's `wakatime_host` may name, such as `wakapi.dev`. Replaces the default, `wakatime.com`, so list it to keep it. |
+| `include-private` | no       | `false`        | `true` counts private repositories on the cards that leave them out. See [Private repositories](#private-repositories).                                |
 
 The account option defaults to the repository owner: `org` for the org, org-activity and org-calendar cards, `username` for the rest. Not for `gist`, keyed on its id, or `wakatime`, keyed on a WakaTime profile rather than a GitHub login.
 
 `token` defaults to the workflow's `github.token`, enough for public data. Private repositories and gists need an explicit PAT.
+
+### Private repositories
+
+By default these count public repositories only, whatever `token` can read:
+
+- the `top-langs`, `org-activity` and `org-calendar` cards
+- the `stats` card's stars, `contributed_to_all_time` and `scope`
+
+Set `include-private: true`, with a PAT that can read the private ones, to count those too. Anyone who can see the SVG sees the totals. The `contributed-to` and `pin` cards never show a private repository.
 
 ## Outputs
 
