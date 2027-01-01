@@ -1,5 +1,17 @@
 # Changelog
 
+## 0.22.0
+
+### 💥 Breaking changes
+
+- Render with [`@stats-forge/github-stats-forge-core@0.22.0`](https://github.com/stats-forge/github-stats-forge/releases/tag/%40stats-forge/github-stats-forge-core%400.22.0) ([#230](https://github.com/stats-forge/github-stats-forge-action/pull/230) by [@marcalexiei](https://github.com/marcalexiei))
+
+  - Follow core's minor version, so 0.21.0 is skipped.
+
+### ✨ Features
+
+- Add the `include-private` input, counting private repositories on the stats, top-langs, org-activity and org-calendar cards; core 0.22.0 counts only public ones otherwise ([#231](https://github.com/stats-forge/github-stats-forge-action/pull/231) by [@marcalexiei](https://github.com/marcalexiei))
+
 ## 0.20.0
 
 ### ✨ Features
