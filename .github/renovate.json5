@@ -1,0 +1,29 @@
+{
+  $schema: 'https://docs.renovatebot.com/renovate-schema.json',
+
+  extends: ['github>marcalexiei/configs:renovate-preset.json5'],
+
+  packageRules: [
+    {
+      matchManagers: ['npm'],
+      matchDepTypes: ['devDependencies'],
+      groupName: 'dev-dependencies',
+    },
+
+    // Bumped by hand: the action follows its major and minor.
+    { matchPackageNames: ['@stats-forge/github-stats-forge-core'], enabled: false },
+
+    // Bundled into the action, so its bump is a release.
+    {
+      matchManagers: ['npm'],
+      matchDepTypes: ['dependencies'],
+      postUpgradeTasks: {
+        commands: [
+          '.github/scripts/renovate-changeset.sh {{{depNameSanitized}}} . "build: update {{{depName}}} to {{{newValue}}}"',
+        ],
+        fileFilters: ['.changeset/*.md'],
+        executionMode: 'update',
+      },
+    },
+  ],
+}
