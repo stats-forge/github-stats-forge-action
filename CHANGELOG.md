@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.22.1
+
+### 🔨 Build
+
+- Render with [`@stats-forge/github-stats-forge-core@0.22.1`](https://github.com/stats-forge/github-stats-forge/releases/tag/%40stats-forge/github-stats-forge-core%400.22.1) ([#236](https://github.com/stats-forge/github-stats-forge-action/pull/236) by [@marcalexiei](https://github.com/marcalexiei))
+
 ## 0.22.0
 
 ### 💥 Breaking changes
