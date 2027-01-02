@@ -189,8 +189,8 @@ importers:
         specifier: 3.0.1
         version: 3.0.1
       '@stats-forge/github-stats-forge-core':
-        specifier: 0.22.0
-        version: 0.22.0
+        specifier: 0.22.1
+        version: 0.22.1
     devDependencies:
       '@changesets/cli':
         specifier: 3.2.0
@@ -1147,14 +1147,14 @@ packages:
   '@standard-schema/spec@1.1.0':
     resolution: {integrity: sha512-l2aFy5jALhniG5HgqrD6jXLi/rUWrKvqN/qJx6yoJsgKhblVd+iqqU4RCXavm/jPityDo5TCvKMnpjKnOriy0w==}
 
-  '@stats-forge/card-kit@0.3.0':
-    resolution: {integrity: sha512-+jPLSVHGEL9GV0MJbQbJGGQGlDhLdnKOA/BWPvq2A/1g0syj/NDHevbBr0xy1kiYgLJwk3UK0bgOWyJOFa3AlA==}
+  '@stats-forge/card-kit@0.4.0':
+    resolution: {integrity: sha512-lk366EaxQfxuf9PrHiGKaaLLX5n3AqUoKZyrjZVTR3JFCp4VGePHl34MWygRHU9eUFDq+tJwP3KYt7Mdv/r5VQ==}
     engines: {node: ^24 || >=26}
     peerDependencies:
       zod: ^4.6.7
 
-  '@stats-forge/github-stats-forge-core@0.22.0':
-    resolution: {integrity: sha512-+vLDVvyRE+PIcBoAY7ro4kUp3YgNCVOaEuVrtFeHiUBig5Vg3ByqEBHQz7jdeLzOIybaGkXMXbjtld9mV5WH2w==}
+  '@stats-forge/github-stats-forge-core@0.22.1':
+    resolution: {integrity: sha512-+HVqOurmlOMAUFooK4Ff4byfYAcjk2uB8IJv0D/AfLggxkucJIGsY/9/C8vgO07AJ96pniRvzIw9yAL8xmR1eA==}
     engines: {node: ^24 || >=26}
 
   '@tybys/wasm-util@0.10.5':
@@ -2396,13 +2396,13 @@ snapshots:
 
   '@standard-schema/spec@1.1.0': {}
 
-  '@stats-forge/card-kit@0.3.0(zod@4.6.7)':
+  '@stats-forge/card-kit@0.4.0(zod@4.6.7)':
     dependencies:
       zod: 4.6.7
 
-  '@stats-forge/github-stats-forge-core@0.22.0':
+  '@stats-forge/github-stats-forge-core@0.22.1':
     dependencies:
-      '@stats-forge/card-kit': 0.3.0(zod@4.6.7)
+      '@stats-forge/card-kit': 0.4.0(zod@4.6.7)
       zod: 4.6.7
 
   '@tybys/wasm-util@0.10.5':
